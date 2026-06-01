@@ -1,0 +1,6 @@
+{
+  "name": "M-Flow: Mall Multi-Region Traffic Analytics",
+  "description": "Professional multi-region mall pedestrian flow and dwell time analysis system using Little's Law and EMA smoothing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
